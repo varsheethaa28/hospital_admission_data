@@ -1,0 +1,21 @@
+Patient_ID,Age,Gender,Admission_Date,Discharge_Date,Diagnosis,Hospital_Name,Length_of_Stay,Admission_Day
+1001,55.0,F,2025-01-01,2025-01-08,Flu,MIOT,7,Wednesday
+1002,40.0,male,2025-01-04,2025-01-08,Injury,Global,4,Saturday
+1003,60.0,Male,2025-01-07,2025-01-16,Fever,ABC Hospital,9,Tuesday
+1004,45.0,F,2025-01-10,2025-01-13,Asthma,MIOT,3,Friday
+1005,55.0,Female,2025-01-13,2025-01-18,Covid-19,ABC Hospital,5,Monday
+1007,35.0,male,2025-01-19,2025-01-26,Covid-19,Global,7,Sunday
+1008,55.0,F,2025-01-22,2025-01-27,Injury,ABC Hospital,5,Wednesday
+1009,60.0,Male,2025-01-25,2025-02-03,Injury,MIOT,9,Saturday
+1010,45.0,Male,2025-01-28,2025-02-04,Injury,Apollo,7,Tuesday
+1011,40.0,M,2025-01-31,2025-02-02,Covid-19,,2,Friday
+1012,60.0,M,2025-02-03,2025-02-07,Asthma,MIOT,4,Monday
+1013,60.0,Female,2025-02-06,2025-02-15,Injury,Apollo,9,Thursday
+1014,35.0,F,2025-02-09,2025-02-11,Diabetes,MIOT,2,Sunday
+1015,50.0,F,2025-02-12,2025-02-21,Covid-19,Apollo,9,Wednesday
+1016,45.0,female,2025-02-15,2025-02-20,Covid-19,Global,5,Saturday
+1017,30.0,female,2025-02-18,2025-02-20,Asthma,ABC Hospital,2,Tuesday
+1018,60.0,female,2025-02-21,2025-02-25,Covid-19,Apollo,4,Friday
+1019,50.0,M,2025-02-24,2025-03-03,Covid-19,MIOT,7,Monday
+1020,30.0,F,2025-02-27,2025-03-07,Injury,Global,8,Thursday
+1004,45.0,F,2025-01-10,2025-01-13,Asthma,MIOT,3,Friday
